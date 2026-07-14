@@ -6,6 +6,8 @@
     flex-direction: column;
     align-items: center;
     justify-content: end;
+    margin-top: 5px;
+    margin-bottom: 5px;
 }
 
 #life{
@@ -19,4 +21,10 @@
     width: 100px;
     height: 100px;
     background-color: greenyellow;
+}
+
+#blue{
+    width: 100px;
+    height: 100px;
+    background-color: lightblue;
 }
