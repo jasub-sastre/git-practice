@@ -1,7 +1,7 @@
 
 .type1 {
     width: 100%;
-    height: 50vh;
+    height: 25vh;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -13,4 +13,10 @@
     height: 100px;
     background-color: blueviolet;
     
+}
+
+#green{
+    width: 100px;
+    height: 100px;
+    background-color: greenyellow;
 }
